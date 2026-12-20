@@ -130,8 +130,7 @@ public class LdapGroupObject {
 	public LdapGroupObject removePrefix() {
 		if (prefix != null) {
 			if (name != null) {
-				String currPrefix = name.substring(0, prefix.length());
-				if (prefix.equals(currPrefix)) {
+				if (name.startsWith(prefix)) {
 					this.name = this.name.substring(prefix.length());
 				}
 			}
